@@ -4,6 +4,8 @@ from app.image_upload.route import router as upload_router
 from app.utils.logging_config import configure_logger
 from app.Core.DB.database import initialize_db
 
+import utils.transport
+import utils.session
 logger = configure_logger()
 
 async def lifespan(app: FastAPI):
